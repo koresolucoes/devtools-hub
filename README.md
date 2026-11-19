@@ -1,10 +1,8 @@
 # DevsHub
 
-> **"Vibe code fast. DevsHub makes sure it actually ships."**
+DevsHub analyzes software repositories, identifies gaps in project configuration, and generates CI pipelines. Its rule engine evaluates facts detected from source files and configuration, including the framework, package manager, and existing quality checks.
 
-DevsHub is a platform engineered for vibe coders, AI engineers, and developers utilizing coding agents (Codex, Claude, Cursor, Copilot). It transforms raw LLM-generated code into structurally sound, production-ready applications. 
-
-DevsHub is not a chatbot. It is a deterministic Analysis Engine coupled with an extensible Rules Engine that deeply understands your repository, spots what's missing, and generates execution plans tailored to your AI coding agents.
+To try it locally, follow the [quick start](#quick-start). To review the implementation, start with [the analysis and rules modules](#architecture).
 
 ## Features
 
