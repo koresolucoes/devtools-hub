@@ -16,7 +16,7 @@ To try it locally, follow the [quick start](#quick-start). To review the impleme
 ## Development Setup
 
 ### Requirements
-- Node.js 20.x or higher
+- Node.js 24.x (24.15.0 or newer), matching the locked development and test dependencies
 - npm (or pnpm/yarn/bun)
 
 ### Quick Start
